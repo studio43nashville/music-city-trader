@@ -16,11 +16,11 @@
 .mct-tribe-promo .mct-tribe-text { max-width: 650px; margin: 0; color: #e2dce2; line-height: 1.6; }
 .mct-tribe-promo .mct-tribe-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border-radius: 7px; background: #ff3fa4; color: #171b21; font-weight: 800; text-decoration: none; }
 .mct-tribe-promo .mct-tribe-link:hover { background: #ff8bca; }
-@media (max-width: 850px) {
+@media (max-width: 1050px) {
   .mct-shared-header .mct-nav { position: relative; flex-wrap: wrap; padding: 10px 0; }
   .mct-shared-header .mct-nav-links { flex: 1 0 100%; align-items: stretch; flex-direction: column; gap: 2px; }
   .mct-shared-header.mct-nav-ready .mct-menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
   .mct-shared-header.mct-nav-ready .mct-nav-links[hidden] { display: none; }
   .mct-shared-header .mct-nav-links a { padding: 12px; }
 }
-@media (min-width: 851px) { .mct-shared-header .mct-nav-links[hidden] { display: flex; } }
+@media (min-width: 1051px) { .mct-shared-header .mct-nav-links[hidden] { display: flex; } }

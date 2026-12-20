@@ -9,11 +9,13 @@ the menu ID must be unique per page. The unhidden menu is a no-JS fallback.
     <a class="mct-logo" href="/" aria-label="Music City Trader home"><img src="/music-city-trader-logo.png" alt=""></a>
     <button class="mct-menu-toggle" type="button" aria-expanded="false" aria-controls="mct-main-menu">Menu</button>
     <ul class="mct-nav-links" id="mct-main-menu">
+      <li><a href="/">Home</a></li>
       <li><a href="/journal/">Futures</a></li>
       <li><a href="/forex/">Forex</a></li>
       <li><a href="/binaryoptions/">Binary</a></li>
       <li><a href="https://www.youtube.com/@musiccitytrader">YouTube</a></li>
       <li><a href="/blog/">Blog</a></li>
+      <li><a href="https://www.skool.com/music-city-trader-1427">Trader Tribe</a></li>
     </ul>
   </nav>
 </header>
@@ -35,7 +37,7 @@ the menu in HTML: this keeps links usable when JavaScript is unavailable.
       var button = header.querySelector('.mct-menu-toggle');
       var menu = header.querySelector('.mct-nav-links');
       if (!button || !menu || !menu.id || button.getAttribute('aria-controls') !== menu.id) return;
-      var mobile = window.matchMedia('(max-width: 850px)');
+      var mobile = window.matchMedia('(max-width: 1050px)');
       function setOpen(open, returnFocus) {
         button.setAttribute('aria-expanded', String(open));
         menu.hidden = mobile.matches && !open;
