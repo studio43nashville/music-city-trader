@@ -1,0 +1,26 @@
+/* Shared components only. See mct-shared.js for the markup contract. */
+.mct-shared-header, .mct-shared-header *, .mct-tribe-promo, .mct-tribe-promo * { box-sizing: border-box; }
+.mct-shared-header { position: relative; z-index: 20; background: #171b21; border-bottom: 1px solid #3f4650; color: #fff4fb; font-family: Inter, system-ui, sans-serif; }
+.mct-shared-header .mct-nav { width: min(1180px, calc(100% - 32px)); min-height: 72px; height: auto; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.mct-shared-header .mct-logo { display: inline-flex; align-items: center; flex: 0 0 auto; text-decoration: none; }
+.mct-shared-header .mct-logo img { display: block; width: auto; height: auto; max-width: min(190px, 55vw); max-height: 52px; }
+.mct-shared-header .mct-nav-links { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.mct-shared-header .mct-nav-links a { display: block; padding: 10px 12px; color: #fff4fb; font-size: .95rem; font-weight: 700; line-height: 1.3; text-decoration: none; border-radius: 6px; }
+.mct-shared-header .mct-nav-links a:hover, .mct-shared-header .mct-nav-links a[aria-current="page"] { color: #ff8bca; background: #2b3038; }
+.mct-shared-header .mct-menu-toggle { display: none; min-width: 44px; min-height: 44px; padding: 8px 12px; border: 1px solid #ff8bca; border-radius: 7px; background: #22272e; color: #fff4fb; font: inherit; font-weight: 700; cursor: pointer; }
+.mct-shared-header :is(a, button):focus-visible, .mct-tribe-promo a:focus-visible { outline: 3px solid #ff8bca; outline-offset: 3px; }
+.mct-tribe-promo { padding: 36px 16px; background: #171b21; color: #fff4fb; font-family: Inter, system-ui, sans-serif; }
+.mct-tribe-promo .mct-tribe-inner { width: min(1180px, 100%); margin: 0 auto; padding: clamp(24px, 4vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; border: 1px solid #ff3fa4; border-radius: 12px; background: linear-gradient(120deg, #22272e, #30212f); }
+.mct-tribe-promo .mct-tribe-copy { flex: 1 1 320px; }
+.mct-tribe-promo .mct-tribe-title { margin: 0 0 8px; color: #fff4fb; font: 800 clamp(1.4rem, 3vw, 2rem)/1.15 Inter, system-ui, sans-serif; }
+.mct-tribe-promo .mct-tribe-text { max-width: 650px; margin: 0; color: #e2dce2; line-height: 1.6; }
+.mct-tribe-promo .mct-tribe-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border-radius: 7px; background: #ff3fa4; color: #171b21; font-weight: 800; text-decoration: none; }
+.mct-tribe-promo .mct-tribe-link:hover { background: #ff8bca; }
+@media (max-width: 850px) {
+  .mct-shared-header .mct-nav { position: relative; flex-wrap: wrap; padding: 10px 0; }
+  .mct-shared-header .mct-nav-links { flex: 1 0 100%; align-items: stretch; flex-direction: column; gap: 2px; }
+  .mct-shared-header.mct-nav-ready .mct-menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .mct-shared-header.mct-nav-ready .mct-nav-links[hidden] { display: none; }
+  .mct-shared-header .mct-nav-links a { padding: 12px; }
+}
+@media (min-width: 851px) { .mct-shared-header .mct-nav-links[hidden] { display: flex; } }
